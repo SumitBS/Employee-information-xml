@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<employee dept = "civil">
+<record emp_id = "1">
+<name>ajay</name>
+<position>ceo</position>
+</record>
+<record emp_id = "2">
+<name>jay</name>
+<position>manager</position>
+</record>
+<record emp_id = "3">
+<name>vijay</name>
+<position>sales</position>
+</record>
+</employee>
